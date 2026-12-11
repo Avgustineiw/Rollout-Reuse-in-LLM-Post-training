@@ -17,7 +17,7 @@ python code/analyze.py
 This recomputes both tables and the paired intervals from saved scores
 and timings.
 
-## Reproduce the paper tables
+## Rerun training and evaluation on GPU
 
 Use a CUDA GPU with a CUDA 12.8-compatible driver. Allow more time on different hardware, since generation speed can differ.
 
